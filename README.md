@@ -8,28 +8,33 @@ Designed especially for telemetry-heavy Home Assistant dashboards (HVAC, energy,
 
 > *Concept previews using fictional smart-home telemetry data.*
 
-### Evangelion Original
-Classic 1995 NERV / MAGI console palette: amber (`#f08724`), cel-emerald (`#5ee39b`), and alarm vermilion (`#e31c18`) on deep obsidian (`#060405`).
+### Evangelion Original (Dark & Light)
+- **Dark:** Classic 1995 NERV / MAGI console palette—amber (`#f08724`), cel-emerald (`#5ee39b`), and alarm vermilion (`#e31c18`) on deep obsidian (`#060405`).
+- **Light ("NERV Technical Dossier"):** Warm aged-paper canvas (`#f2ece1`) with cream-white cards (`#faf6ee`), deep charcoal ink, and burnt NERV amber (`#c86410`) borders & corner brackets.
 
-![Evangelion Original Preview](images/preview-original.jpg)
+![Evangelion Original Dark Preview](images/preview-original.jpg)
+![Evangelion Original Light Preview](images/preview-original-light.jpg)
 
-### Evangelion Modern
-EVA-UI's sleek dark zinc control-room palette (`#09090b` / `#18181b`) with warm gold (`#d5b465`), vermilion (`#e0361c`), and tactical blue (`#5a69c4`) data series.
+### Evangelion Modern (Dark & Light)
+- **Dark:** EVA-UI's sleek dark zinc control-room (`#09090b` / `#18181b`) with warm gold (`#d5b465`), vermilion (`#e0361c`), and tactical blue (`#5a69c4`).
+- **Light ("Zinc Daylight"):** Architectural off-white zinc (`#f4f4f5` / `#ffffff`) with contrast-tuned gold (`#a87919`), vermilion (`#c92a14`), and indigo-blue (`#3f4ea8`).
 
-![Evangelion Modern Preview](images/preview-modern.jpg)
+![Evangelion Modern Dark Preview](images/preview-modern.jpg)
+![Evangelion Modern Light Preview](images/preview-modern-light.jpg)
 
-### Evangelion Mono
-High-contrast monochrome tactical console (`#0a0a0a` / `#171717`) with pure greyscale readouts and zero hue or glow.
+### Evangelion Mono (Dark & Light)
+- **Dark:** High-contrast monochrome tactical console (`#0a0a0a` / `#171717`).
+- **Light ("Episode Title Card Paper"):** Stark black ink (`#0a0a0a`) on warm gallery paper (`#f5f4f0` / `#ffffff`) with zero hue.
 
 ---
 
 ## Included Themes
 
-Installing this repository adds three themes to Home Assistant:
+Installing this repository adds three themes to Home Assistant—**each supporting native `Auto`, `Light`, and `Dark` modes** in your User Profile:
 
-- **`Evangelion Original`** — Saturated MAGI amber, emerald nominal indicators, vermilion alerts, `0px` corners.
-- **`Evangelion Modern`** — Dark zinc surfaces, hairline borders, gold/blue/red telemetry colors, `0px` corners.
-- **`Evangelion Mono`** — Pure monochrome greys on near-black, `0px` corners.
+- **`Evangelion Original`** — MAGI Amber (Dark) / NERV Technical Dossier (Light)
+- **`Evangelion Modern`** — Dark Zinc Control Room (Dark) / Zinc Daylight (Light)
+- **`Evangelion Mono`** — Tactical Monochrome (Dark) / Episode Title Card Paper (Light)
 
 ---
 
