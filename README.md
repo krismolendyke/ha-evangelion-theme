@@ -12,19 +12,25 @@ Designed especially for telemetry-heavy Home Assistant dashboards (HVAC, energy,
 - **Dark:** Classic 1995 NERV / MAGI console palette—amber (`#f08724`), cel-emerald (`#5ee39b`), and alarm vermilion (`#e31c18`) on deep obsidian (`#060405`).
 - **Light ("NERV Technical Dossier"):** Warm aged-paper canvas (`#f2ece1`) with cream-white cards (`#faf6ee`), deep charcoal ink, and burnt NERV amber (`#c86410`) borders & corner brackets.
 
-![Evangelion Original Dark Preview](images/preview-original.jpg)
-![Evangelion Original Light Preview](images/preview-original-light.jpg)
+| Dark — MAGI Amber | Light — NERV Technical Dossier |
+| :---: | :---: |
+| ![Evangelion Original Dark Preview](images/preview-original.jpg) | ![Evangelion Original Light Preview](images/preview-original-light.jpg) |
 
 ### Evangelion Modern (Dark & Light)
 - **Dark:** EVA-UI's sleek dark zinc control-room (`#09090b` / `#18181b`) with warm gold (`#d5b465`), vermilion (`#e0361c`), and tactical blue (`#5a69c4`).
 - **Light ("Zinc Daylight"):** Architectural off-white zinc (`#f4f4f5` / `#ffffff`) with contrast-tuned gold (`#a87919`), vermilion (`#c92a14`), and indigo-blue (`#3f4ea8`).
 
-![Evangelion Modern Dark Preview](images/preview-modern.jpg)
-![Evangelion Modern Light Preview](images/preview-modern-light.jpg)
+| Dark — Zinc Control Room | Light — Zinc Daylight |
+| :---: | :---: |
+| ![Evangelion Modern Dark Preview](images/preview-modern.jpg) | ![Evangelion Modern Light Preview](images/preview-modern-light.jpg) |
 
 ### Evangelion Mono (Dark & Light)
 - **Dark:** High-contrast monochrome tactical console (`#0a0a0a` / `#171717`).
 - **Light ("Episode Title Card Paper"):** Stark black ink (`#0a0a0a`) on warm gallery paper (`#f5f4f0` / `#ffffff`) with zero hue.
+
+| Dark — Tactical Monochrome | Light — Episode Title Card Paper |
+| :---: | :---: |
+| ![Evangelion Mono Dark Preview](images/preview-mono-dark.jpg) | ![Evangelion Mono Light Preview](images/preview-mono-light.jpg) |
 
 ---
 
