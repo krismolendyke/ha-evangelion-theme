@@ -73,7 +73,7 @@ Evangelion Original:
   divider-color: "var(--eu-border-soft)"
   outline-color: "var(--eu-border)"
 
-  # Sharp 0px control-room geometry (HA 2026 border-radius tokens)
+  # Sharp 0px control-room geometry (HA 2026 & Web Awesome border-radius tokens)
   border-radius: "0px"
   ha-card-border-radius: "0px"
   ha-dialog-border-radius: "0px"
@@ -83,6 +83,11 @@ Evangelion Original:
   ha-border-radius-xl: "0px"
   ha-border-radius-2xl: "0px"
   ha-border-radius-pill: "0px"
+  wa-border-radius-s: "0px"
+  wa-border-radius-m: "0px"
+  wa-border-radius-l: "0px"
+  wa-border-radius-pill: "0px"
+  wa-border-radius-circle: "0px"
   ha-card-border-color: "var(--eu-border)"
   ha-card-border-width: "1px"
   ha-card-border-style: "solid"
@@ -132,7 +137,19 @@ Evangelion Original:
   label-badge-background-color: "var(--eu-surface-2)"
   label-badge-text-color: "var(--eu-ink)"
 
-  # Controls, text fields, time inputs & dropdowns (fixes white input boxes in light profile)
+  # Controls, HA 2026 Web Awesome switches, text fields, time inputs & dropdowns
+  ha-switch-background-color: "var(--eu-surface-2)"
+  ha-switch-background-color-hover: "var(--eu-surface-3)"
+  ha-switch-border-color: "var(--eu-border)"
+  ha-switch-thumb-background-color: "rgba(240, 135, 36, 0.55)"
+  ha-switch-thumb-background-color-hover: "var(--eu-accent)"
+  ha-switch-thumb-border-color: "var(--eu-border)"
+  ha-switch-checked-background-color: "var(--eu-accent)"
+  ha-switch-checked-background-color-hover: "#ff9d2e"
+  ha-switch-checked-border-color: "#ff9d2e"
+  ha-switch-checked-thumb-background-color: "var(--eu-bg)"
+  ha-switch-checked-thumb-background-color-hover: "var(--eu-bg)"
+  ha-switch-checked-thumb-border-color: "var(--eu-bg)"
   switch-checked-button-color: "var(--eu-accent)"
   switch-checked-track-color: "rgba(240, 135, 36, 0.38)"
   switch-unchecked-button-color: "var(--eu-muted)"
@@ -336,7 +353,7 @@ Evangelion Modern:
   divider-color: "var(--fx-line)"
   outline-color: "var(--fx-line-2)"
 
-  # Sharp 0px control-room geometry
+  # Sharp 0px control-room geometry (HA 2026 & Web Awesome)
   border-radius: "0px"
   ha-card-border-radius: "0px"
   ha-dialog-border-radius: "0px"
@@ -346,6 +363,11 @@ Evangelion Modern:
   ha-border-radius-xl: "0px"
   ha-border-radius-2xl: "0px"
   ha-border-radius-pill: "0px"
+  wa-border-radius-s: "0px"
+  wa-border-radius-m: "0px"
+  wa-border-radius-l: "0px"
+  wa-border-radius-pill: "0px"
+  wa-border-radius-circle: "0px"
   ha-card-border-color: "var(--fx-line-2)"
   ha-card-border-width: "1px"
   ha-card-border-style: "solid"
@@ -395,7 +417,19 @@ Evangelion Modern:
   label-badge-background-color: "var(--fx-card-2)"
   label-badge-text-color: "var(--fx-white)"
 
-  # Controls, text fields, time inputs & dropdowns
+  # Controls, HA 2026 Web Awesome switches, text fields, time inputs & dropdowns
+  ha-switch-background-color: "var(--fx-card-2)"
+  ha-switch-background-color-hover: "var(--fx-card-3)"
+  ha-switch-border-color: "var(--fx-line-2)"
+  ha-switch-thumb-background-color: "var(--fx-grey)"
+  ha-switch-thumb-background-color-hover: "var(--fx-white)"
+  ha-switch-thumb-border-color: "transparent"
+  ha-switch-checked-background-color: "var(--fx-yellow)"
+  ha-switch-checked-background-color-hover: "#e6cd8c"
+  ha-switch-checked-border-color: "var(--fx-yellow)"
+  ha-switch-checked-thumb-background-color: "var(--fx-ink)"
+  ha-switch-checked-thumb-background-color-hover: "var(--fx-ink)"
+  ha-switch-checked-thumb-border-color: "var(--fx-ink)"
   switch-checked-button-color: "var(--fx-yellow)"
   switch-checked-track-color: "rgba(213, 180, 101, 0.35)"
   switch-unchecked-button-color: "var(--fx-grey)"
@@ -573,7 +607,7 @@ Evangelion Mono:
   divider-color: "var(--fx-line)"
   outline-color: "var(--fx-line-2)"
 
-  # Sharp 0px control-room geometry
+  # Sharp 0px control-room geometry (HA 2026 & Web Awesome)
   border-radius: "0px"
   ha-card-border-radius: "0px"
   ha-dialog-border-radius: "0px"
@@ -583,6 +617,11 @@ Evangelion Mono:
   ha-border-radius-xl: "0px"
   ha-border-radius-2xl: "0px"
   ha-border-radius-pill: "0px"
+  wa-border-radius-s: "0px"
+  wa-border-radius-m: "0px"
+  wa-border-radius-l: "0px"
+  wa-border-radius-pill: "0px"
+  wa-border-radius-circle: "0px"
   ha-card-border-color: "var(--fx-line-2)"
   ha-card-border-width: "1px"
   ha-card-border-style: "solid"
@@ -632,7 +671,19 @@ Evangelion Mono:
   label-badge-background-color: "var(--fx-card-2)"
   label-badge-text-color: "var(--fx-white)"
 
-  # Controls, text fields, time inputs & dropdowns
+  # Controls, HA 2026 Web Awesome switches, text fields, time inputs & dropdowns
+  ha-switch-background-color: "var(--fx-card-2)"
+  ha-switch-background-color-hover: "var(--fx-card-3)"
+  ha-switch-border-color: "var(--fx-line-2)"
+  ha-switch-thumb-background-color: "var(--fx-grey)"
+  ha-switch-thumb-background-color-hover: "var(--fx-white)"
+  ha-switch-thumb-border-color: "transparent"
+  ha-switch-checked-background-color: "var(--fx-white)"
+  ha-switch-checked-background-color-hover: "var(--fx-yellow)"
+  ha-switch-checked-border-color: "var(--fx-white)"
+  ha-switch-checked-thumb-background-color: "var(--fx-ink)"
+  ha-switch-checked-thumb-background-color-hover: "var(--fx-ink)"
+  ha-switch-checked-thumb-border-color: "var(--fx-ink)"
   switch-checked-button-color: "var(--fx-white)"
   switch-checked-track-color: "rgba(255, 255, 255, 0.35)"
   switch-unchecked-button-color: "#8a8a8a"

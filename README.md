@@ -87,7 +87,8 @@ This does not affect any non-Evangelion dashboards.
 
 All three variants include optional `card-mod-theme:` blocks.
 - **Without `card-mod`:** Completely ignored—no errors or extra dependencies.
-- **With [`lovelace-card-mod`](https://github.com/thomasloven/lovelace-card-mod):** Automatically enables uppercase tracked card headers, crisp hairline dividers, and (on `Evangelion Original`) subtle CRT scanlines and amber phosphor glow.
+- **With [`lovelace-card-mod`](https://github.com/thomasloven/lovelace-card-mod) (v4+):** Automatically enables tinted uppercase glowing card headers, crisp hairline dividers, and (on `Evangelion Original`) 10px amber corner L-brackets and subtle CRT scanlines.
+  - **Setup note for `card-mod` v4:** Load `card-mod` via `frontend: extra_module_url:` in `configuration.yaml` (matching the exact `?v=...` URL from **Settings → Dashboards → Resources** to avoid duplicate-patch warnings) and select the theme on your **User Profile** (note that `card-mod-theme` does not activate on per-view-only theme overrides).
 
 ---
 
