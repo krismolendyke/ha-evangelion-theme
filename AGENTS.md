@@ -43,5 +43,5 @@ Run before committing or cutting a release:
 
 ```bash
 python3 -m json.tool hacs.json > /dev/null
-python3 -c "import yaml; d = yaml.safe_load(open('themes/evangelion.yaml')); assert set(d) == {'Evangelion Original', 'Evangelion Modern', 'Evangelion Mono'}, list(d); print('OK:', list(d))"
+uv run --with pyyaml python3 -c "import yaml; d = yaml.safe_load(open('themes/evangelion.yaml')); assert set(d) == {'Evangelion Original', 'Evangelion Modern', 'Evangelion Mono'}, list(d); print('OK:', list(d))"
 ```
