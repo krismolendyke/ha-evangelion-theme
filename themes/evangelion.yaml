@@ -224,58 +224,58 @@ Evangelion Original:
   rgb-card-background-color: "11, 6, 7"
 
   # Optional card-mod polish (inert if card-mod is not installed)
-  card-mod-view-yaml: |
-    .: |
-      hui-sections-view, hui-masonry-view, hui-panel-view {
-        background-color: #060405 !important;
-        background-image:
-          repeating-linear-gradient(
-            0deg,
-            rgba(240, 135, 36, 0.03) 0px,
-            rgba(240, 135, 36, 0.03) 1px,
-            transparent 1px,
-            transparent 3px
-          ),
-          radial-gradient(circle at 50% 0%, rgba(240, 135, 36, 0.07), transparent 65%);
-      }
-  card-mod-card-yaml: |
-    .: |
-      ha-card {
-        border: 1px solid rgba(240, 135, 36, 0.45) !important;
-        background-image:
-          linear-gradient(to right, #f08724 2px, transparent 2px),
-          linear-gradient(to bottom, #f08724 2px, transparent 2px),
-          linear-gradient(to left, #f08724 2px, transparent 2px),
-          linear-gradient(to bottom, #f08724 2px, transparent 2px),
-          linear-gradient(to right, #f08724 2px, transparent 2px),
-          linear-gradient(to top, #f08724 2px, transparent 2px),
-          linear-gradient(to left, #f08724 2px, transparent 2px),
-          linear-gradient(to top, #f08724 2px, transparent 2px);
-        background-position: 0 0, 0 0, 100% 0, 100% 0, 0 100%, 0 100%, 100% 100%, 100% 100%;
-        background-size: 8px 8px;
-        background-repeat: no-repeat;
-        box-shadow: inset 0 0 0 1px rgba(240, 135, 36, 0.08), 0 0 16px rgba(240, 135, 36, 0.07) !important;
-      }
-      .card-header {
-        font-family: var(--ha-font-family-heading) !important;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
-        font-weight: 700;
-        text-shadow: 0 0 10px rgba(240, 135, 36, 0.48);
-        border-bottom: 1px solid rgba(240, 135, 36, 0.28);
-        margin-bottom: 8px;
-      }
-      hui-heading-card ha-card {
-        border: none !important;
-        background: transparent !important;
-        box-shadow: none !important;
-      }
-      .container .title {
-        font-family: var(--ha-font-family-heading) !important;
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        text-shadow: 0 0 8px rgba(240, 135, 36, 0.4);
-      }
+  card-mod-view: |
+    hui-sections-view, hui-masonry-view, hui-panel-view {
+      background-color: #060405 !important;
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          rgba(240, 135, 36, 0.035) 0px,
+          rgba(240, 135, 36, 0.035) 1px,
+          transparent 1px,
+          transparent 3px
+        ),
+        radial-gradient(circle at 50% 0%, rgba(240, 135, 36, 0.08), transparent 65%);
+    }
+  card-mod-card: |
+    :host {
+      color-scheme: dark;
+    }
+    ha-card {
+      color-scheme: dark;
+      border: 1px solid rgba(240, 135, 36, 0.45) !important;
+      background-image:
+        linear-gradient(to right, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to bottom, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to left, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to bottom, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to right, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to top, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to left, #ff9d2e 2px, transparent 2px),
+        linear-gradient(to top, #ff9d2e 2px, transparent 2px);
+      background-position: 0 0, 0 0, 100% 0, 100% 0, 0 100%, 0 100%, 100% 100%, 100% 100%;
+      background-size: 10px 10px;
+      background-repeat: no-repeat;
+      box-shadow: inset 0 0 0 1px rgba(240, 135, 36, 0.08), 0 0 18px rgba(240, 135, 36, 0.08) !important;
+    }
+    .card-header {
+      font-family: var(--ha-font-family-heading) !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.12em !important;
+      font-weight: 700 !important;
+      background: rgba(240, 135, 36, 0.09);
+      text-shadow: 0 0 12px rgba(240, 135, 36, 0.55);
+      border-bottom: 1px solid rgba(240, 135, 36, 0.4);
+      padding-top: 10px !important;
+      padding-bottom: 10px !important;
+      margin-bottom: 8px;
+    }
+    .container .title {
+      font-family: var(--ha-font-family-heading) !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.12em !important;
+      text-shadow: 0 0 8px rgba(240, 135, 36, 0.45);
+    }
 
 
 Evangelion Modern:
@@ -487,29 +487,33 @@ Evangelion Modern:
   rgb-card-background-color: "24, 24, 27"
 
   # Optional card-mod polish (inert if card-mod is not installed)
-  card-mod-view-yaml: |
-    .: |
-      hui-sections-view, hui-masonry-view, hui-panel-view {
-        background-color: #09090b !important;
-      }
-  card-mod-card-yaml: |
-    .: |
-      ha-card {
-        border: 1px solid rgba(255, 255, 255, 0.14) !important;
-      }
-      .card-header {
-        font-family: var(--ha-font-family-heading) !important;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        font-weight: 600;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        margin-bottom: 8px;
-      }
-      .container .title {
-        font-family: var(--ha-font-family-heading) !important;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-      }
+  card-mod-view: |
+    hui-sections-view, hui-masonry-view, hui-panel-view {
+      background-color: #09090b !important;
+    }
+  card-mod-card: |
+    :host {
+      color-scheme: dark;
+    }
+    ha-card {
+      color-scheme: dark;
+      border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    }
+    .card-header {
+      font-family: var(--ha-font-family-heading) !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.08em !important;
+      font-weight: 600 !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 10px !important;
+      padding-bottom: 10px !important;
+      margin-bottom: 8px;
+    }
+    .container .title {
+      font-family: var(--ha-font-family-heading) !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.08em !important;
+    }
 
 
 Evangelion Mono:
@@ -720,26 +724,30 @@ Evangelion Mono:
   rgb-card-background-color: "23, 23, 23"
 
   # Optional card-mod polish (inert if card-mod is not installed)
-  card-mod-view-yaml: |
-    .: |
-      hui-sections-view, hui-masonry-view, hui-panel-view {
-        background-color: #0a0a0a !important;
-      }
-  card-mod-card-yaml: |
-    .: |
-      ha-card {
-        border: 1px solid rgba(255, 255, 255, 0.16) !important;
-      }
-      .card-header {
-        font-family: var(--ha-font-family-heading) !important;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        font-weight: 600;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-        margin-bottom: 8px;
-      }
-      .container .title {
-        font-family: var(--ha-font-family-heading) !important;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-      }
+  card-mod-view: |
+    hui-sections-view, hui-masonry-view, hui-panel-view {
+      background-color: #0a0a0a !important;
+    }
+  card-mod-card: |
+    :host {
+      color-scheme: dark;
+    }
+    ha-card {
+      color-scheme: dark;
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    }
+    .card-header {
+      font-family: var(--ha-font-family-heading) !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.08em !important;
+      font-weight: 600 !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 10px !important;
+      padding-bottom: 10px !important;
+      margin-bottom: 8px;
+    }
+    .container .title {
+      font-family: var(--ha-font-family-heading) !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.08em !important;
+    }
