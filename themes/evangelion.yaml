@@ -1,0 +1,504 @@
+# ==============================================================================
+# Evangelion UI (EVA-UI) Theme Pack for Home Assistant
+# Ported from https://www.ff.bio/ui/evangelion by Soham Waychal (MIT License)
+#
+# Includes 3 variants:
+#   - Evangelion Original  (1995 NERV / MAGI amber, vermilion & emerald on void)
+#   - Evangelion Modern    (Dark zinc control-room, gold/red/blue data series)
+#   - Evangelion Mono      (High-contrast tactical monochrome, zero hue/glow)
+#
+# Optional enhancements:
+#   1. Google Fonts CSS resource (Barlow Condensed, Share Tech Mono, Newsreader)
+#   2. lovelace-card-mod (harmlessly ignored if not installed)
+# ==============================================================================
+
+Evangelion Original:
+  card-mod-theme: Evangelion Original
+
+  # Upstream EVA-UI Original tokens (--eu-*)
+  eu-bg: "#060405"
+  eu-surface: "#0b0607"
+  eu-surface-2: "#12090a"
+  eu-accent: "#f08724"
+  eu-accent-ink: "#060405"
+  eu-border: "rgba(240, 135, 36, 0.5)"
+  eu-border-soft: "rgba(240, 135, 36, 0.24)"
+  eu-ink: "#f4e8dc"
+  eu-muted: "rgba(244, 232, 220, 0.62)"
+  eu-mint: "#5ee39b"
+  eu-alert: "#e31c18"
+  eu-alert-lift: "#4a0700"
+  eu-blue: "#4c96ff"
+
+  # Typography
+  primary-font-family: "'Barlow Condensed', 'Arial Narrow', -apple-system, BlinkMacSystemFont, sans-serif"
+  ha-font-family-body: "'Share Tech Mono', ui-monospace, 'SF Mono', Menlo, monospace"
+  ha-font-family-heading: "'Barlow Condensed', 'Arial Narrow', sans-serif"
+  ha-font-family-code: "'Share Tech Mono', ui-monospace, 'SF Mono', Menlo, monospace"
+  ha-font-family-longform: "'Newsreader', Georgia, serif"
+  ha-card-header-font-family: "var(--ha-font-family-heading)"
+  paper-font-common-base_-_font-family: "var(--ha-font-family-body)"
+  paper-font-common-code_-_font-family: "var(--ha-font-family-code)"
+  mdc-typography-font-family: "var(--ha-font-family-body)"
+
+  # Core colors
+  primary-color: "var(--eu-accent)"
+  dark-primary-color: "#c86a12"
+  light-primary-color: "#f6a95c"
+  accent-color: "var(--eu-accent)"
+  text-primary-color: "var(--eu-accent-ink)"
+  primary-text-color: "var(--eu-ink)"
+  secondary-text-color: "var(--eu-muted)"
+  disabled-text-color: "rgba(244, 232, 220, 0.34)"
+  disabled-color: "rgba(240, 135, 36, 0.25)"
+
+  # Backgrounds & surfaces
+  primary-background-color: "var(--eu-bg)"
+  secondary-background-color: "var(--eu-surface)"
+  card-background-color: "var(--eu-surface)"
+  ha-card-background: "var(--eu-surface)"
+  paper-card-background-color: "var(--eu-surface)"
+  paper-dialog-background-color: "var(--eu-surface-2)"
+  paper-listbox-background-color: "var(--eu-surface-2)"
+  material-background-color: "var(--eu-bg)"
+  table-row-background-color: "var(--eu-surface)"
+  table-row-alternative-background-color: "var(--eu-surface-2)"
+  data-table-background-color: "var(--eu-surface)"
+  more-info-header-background: "var(--eu-surface-2)"
+  clear-background-color: "var(--eu-bg)"
+  divider-color: "var(--eu-border-soft)"
+  outline-color: "var(--eu-border)"
+
+  # Sharp 0px control-room geometry
+  border-radius: "0px"
+  ha-card-border-radius: "0px"
+  ha-dialog-border-radius: "0px"
+  ha-card-border-color: "var(--eu-border)"
+  ha-card-border-width: "1px"
+  ha-card-border-style: "solid"
+  ha-card-box-shadow: "none"
+  ha-card-header-color: "var(--eu-accent)"
+  ha-card-header-font-size: "20px"
+
+  # Header & sidebar
+  app-header-background-color: "#090506"
+  app-header-text-color: "var(--eu-accent)"
+  app-header-selection-bar-color: "var(--eu-accent)"
+  app-header-edit-background-color: "var(--eu-alert-lift)"
+  app-header-edit-text-color: "var(--eu-ink)"
+  sidebar-background-color: "#080405"
+  sidebar-text-color: "var(--eu-ink)"
+  sidebar-icon-color: "var(--eu-muted)"
+  sidebar-selected-text-color: "var(--eu-accent)"
+  sidebar-selected-icon-color: "var(--eu-accent)"
+  sidebar-selected-background-color: "rgba(240, 135, 36, 0.12)"
+
+  # Icons & states
+  state-icon-color: "var(--eu-accent)"
+  state-active-color: "var(--eu-accent)"
+  state-inactive-color: "rgba(244, 232, 220, 0.42)"
+  state-icon-unavailable-color: "var(--disabled-text-color)"
+  state-on-color: "var(--eu-mint)"
+  state-off-color: "rgba(244, 232, 220, 0.36)"
+  state-climate-heat-color: "var(--eu-accent)"
+  state-climate-cool-color: "var(--eu-blue)"
+  state-climate-auto-color: "var(--eu-mint)"
+  state-climate-idle-color: "rgba(244, 232, 220, 0.42)"
+
+  # Semantic / feedback colors
+  info-color: "var(--eu-blue)"
+  success-color: "var(--eu-mint)"
+  warning-color: "var(--eu-accent)"
+  error-color: "var(--eu-alert)"
+  label-badge-red: "var(--eu-alert)"
+  label-badge-yellow: "var(--eu-accent)"
+  label-badge-green: "var(--eu-mint)"
+  label-badge-blue: "var(--eu-blue)"
+  label-badge-grey: "var(--eu-muted)"
+  label-badge-background-color: "var(--eu-surface-2)"
+  label-badge-text-color: "var(--eu-ink)"
+
+  # Controls (switches, sliders, inputs)
+  switch-checked-button-color: "var(--eu-accent)"
+  switch-checked-track-color: "rgba(240, 135, 36, 0.38)"
+  switch-unchecked-button-color: "var(--eu-muted)"
+  switch-unchecked-track-color: "rgba(244, 232, 220, 0.16)"
+  paper-slider-knob-color: "var(--eu-accent)"
+  paper-slider-active-color: "var(--eu-accent)"
+  paper-slider-pin-color: "var(--eu-accent)"
+  paper-slider-container-color: "var(--eu-border-soft)"
+  input-fill-color: "var(--eu-surface-2)"
+  input-ink-color: "var(--eu-ink)"
+  input-label-ink-color: "var(--eu-muted)"
+  input-idle-line-color: "var(--eu-border-soft)"
+  input-hover-line-color: "var(--eu-accent)"
+  input-outlined-idle-border-color: "var(--eu-border-soft)"
+  input-outlined-hover-border-color: "var(--eu-accent)"
+  mdc-theme-primary: "var(--eu-accent)"
+  mdc-theme-surface: "var(--eu-surface)"
+  mdc-theme-on-surface: "var(--eu-ink)"
+  mdc-button-outline-color: "var(--eu-border)"
+
+  # Charts, energy & telemetry series
+  energy-grid-consumption-color: "var(--eu-accent)"
+  energy-grid-return-color: "var(--eu-mint)"
+  energy-solar-color: "#f6c453"
+  energy-battery-in-color: "var(--eu-blue)"
+  energy-battery-out-color: "var(--eu-mint)"
+  energy-gas-color: "var(--eu-alert)"
+  energy-water-color: "var(--eu-blue)"
+  graph-color-1: "#f08724"
+  graph-color-2: "#5ee39b"
+  graph-color-3: "#e31c18"
+  graph-color-4: "#4c96ff"
+  graph-color-5: "#f4e8dc"
+  rgb-primary-color: "240, 135, 36"
+  rgb-accent-color: "240, 135, 36"
+  rgb-primary-text-color: "244, 232, 220"
+  rgb-secondary-text-color: "180, 168, 156"
+  rgb-card-background-color: "11, 6, 7"
+
+  # Optional card-mod polish (inert if card-mod is not installed)
+  card-mod-view-yaml: |
+    .: |
+      hui-sections-view, hui-masonry-view, hui-panel-view {
+        background-image: repeating-linear-gradient(
+          0deg,
+          rgba(240, 135, 36, 0.025) 0px,
+          rgba(240, 135, 36, 0.025) 1px,
+          transparent 1px,
+          transparent 3px
+        );
+      }
+  card-mod-card-yaml: |
+    .: |
+      ha-card {
+        border: 1px solid rgba(240, 135, 36, 0.48) !important;
+        box-shadow: inset 0 0 0 1px rgba(240, 135, 36, 0.1), 0 0 14px rgba(240, 135, 36, 0.06) !important;
+      }
+      .card-header {
+        font-family: var(--ha-font-family-heading) !important;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-weight: 600;
+        text-shadow: 0 0 10px rgba(240, 135, 36, 0.42);
+        border-bottom: 1px solid rgba(240, 135, 36, 0.24);
+        margin-bottom: 8px;
+      }
+
+
+Evangelion Modern:
+  card-mod-theme: Evangelion Modern
+
+  # Upstream EVA-UI Modern tokens (--fx-* / .eu-shell[data-fui])
+  fx-ink: "#09090b"
+  fx-card: "#18181b"
+  fx-card-2: "#222226"
+  fx-white: "#fafafa"
+  fx-grey: "#9f9fa9"
+  fx-yellow: "#d5b465"
+  fx-red: "#e0361c"
+  fx-blue: "#5a69c4"
+  fx-line: "rgba(255, 255, 255, 0.1)"
+  fx-line-2: "rgba(255, 255, 255, 0.16)"
+
+  # Typography
+  primary-font-family: "'Barlow Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+  ha-font-family-body: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+  ha-font-family-heading: "'Barlow Condensed', -apple-system, BlinkMacSystemFont, sans-serif"
+  ha-font-family-code: "'Share Tech Mono', ui-monospace, 'SF Mono', Menlo, monospace"
+  ha-font-family-longform: "'Newsreader', Georgia, serif"
+  ha-card-header-font-family: "var(--ha-font-family-heading)"
+  paper-font-common-base_-_font-family: "var(--ha-font-family-body)"
+  paper-font-common-code_-_font-family: "var(--ha-font-family-code)"
+  mdc-typography-font-family: "var(--ha-font-family-body)"
+
+  # Core colors
+  primary-color: "var(--fx-yellow)"
+  dark-primary-color: "#b49346"
+  light-primary-color: "#e6cd8c"
+  accent-color: "var(--fx-yellow)"
+  text-primary-color: "var(--fx-ink)"
+  primary-text-color: "var(--fx-white)"
+  secondary-text-color: "var(--fx-grey)"
+  disabled-text-color: "rgba(250, 250, 250, 0.34)"
+  disabled-color: "rgba(255, 255, 255, 0.18)"
+
+  # Backgrounds & surfaces
+  primary-background-color: "var(--fx-ink)"
+  secondary-background-color: "#111114"
+  card-background-color: "var(--fx-card)"
+  ha-card-background: "var(--fx-card)"
+  paper-card-background-color: "var(--fx-card)"
+  paper-dialog-background-color: "var(--fx-card)"
+  paper-listbox-background-color: "var(--fx-card-2)"
+  material-background-color: "var(--fx-ink)"
+  table-row-background-color: "var(--fx-card)"
+  table-row-alternative-background-color: "var(--fx-card-2)"
+  data-table-background-color: "var(--fx-card)"
+  more-info-header-background: "var(--fx-card-2)"
+  clear-background-color: "var(--fx-ink)"
+  divider-color: "var(--fx-line)"
+  outline-color: "var(--fx-line-2)"
+
+  # Sharp 0px control-room geometry
+  border-radius: "0px"
+  ha-card-border-radius: "0px"
+  ha-dialog-border-radius: "0px"
+  ha-card-border-color: "var(--fx-line-2)"
+  ha-card-border-width: "1px"
+  ha-card-border-style: "solid"
+  ha-card-box-shadow: "none"
+  ha-card-header-color: "var(--fx-white)"
+  ha-card-header-font-size: "18px"
+
+  # Header & sidebar
+  app-header-background-color: "var(--fx-ink)"
+  app-header-text-color: "var(--fx-white)"
+  app-header-selection-bar-color: "var(--fx-yellow)"
+  app-header-edit-background-color: "var(--fx-card-2)"
+  app-header-edit-text-color: "var(--fx-yellow)"
+  sidebar-background-color: "#0c0c0f"
+  sidebar-text-color: "var(--fx-white)"
+  sidebar-icon-color: "var(--fx-grey)"
+  sidebar-selected-text-color: "var(--fx-yellow)"
+  sidebar-selected-icon-color: "var(--fx-yellow)"
+  sidebar-selected-background-color: "rgba(213, 180, 101, 0.1)"
+
+  # Icons & states
+  state-icon-color: "var(--fx-grey)"
+  state-active-color: "var(--fx-yellow)"
+  state-inactive-color: "rgba(159, 159, 169, 0.5)"
+  state-icon-unavailable-color: "var(--disabled-text-color)"
+  state-on-color: "var(--fx-yellow)"
+  state-off-color: "rgba(159, 159, 169, 0.42)"
+  state-climate-heat-color: "var(--fx-yellow)"
+  state-climate-cool-color: "var(--fx-blue)"
+  state-climate-auto-color: "var(--fx-white)"
+  state-climate-idle-color: "rgba(159, 159, 169, 0.5)"
+
+  # Semantic / feedback colors
+  info-color: "var(--fx-blue)"
+  success-color: "#5ee39b"
+  warning-color: "var(--fx-yellow)"
+  error-color: "var(--fx-red)"
+  label-badge-red: "var(--fx-red)"
+  label-badge-yellow: "var(--fx-yellow)"
+  label-badge-green: "#5ee39b"
+  label-badge-blue: "var(--fx-blue)"
+  label-badge-grey: "var(--fx-grey)"
+  label-badge-background-color: "var(--fx-card-2)"
+  label-badge-text-color: "var(--fx-white)"
+
+  # Controls
+  switch-checked-button-color: "var(--fx-yellow)"
+  switch-checked-track-color: "rgba(213, 180, 101, 0.35)"
+  switch-unchecked-button-color: "var(--fx-grey)"
+  switch-unchecked-track-color: "rgba(255, 255, 255, 0.14)"
+  paper-slider-knob-color: "var(--fx-yellow)"
+  paper-slider-active-color: "var(--fx-yellow)"
+  paper-slider-pin-color: "var(--fx-yellow)"
+  paper-slider-container-color: "var(--fx-line-2)"
+  input-fill-color: "var(--fx-card-2)"
+  input-ink-color: "var(--fx-white)"
+  input-label-ink-color: "var(--fx-grey)"
+  input-idle-line-color: "var(--fx-line-2)"
+  input-hover-line-color: "var(--fx-yellow)"
+  input-outlined-idle-border-color: "var(--fx-line-2)"
+  input-outlined-hover-border-color: "var(--fx-yellow)"
+  mdc-theme-primary: "var(--fx-yellow)"
+  mdc-theme-surface: "var(--fx-card)"
+  mdc-theme-on-surface: "var(--fx-white)"
+  mdc-button-outline-color: "var(--fx-line-2)"
+
+  # Charts, energy & telemetry series
+  energy-grid-consumption-color: "var(--fx-blue)"
+  energy-grid-return-color: "var(--fx-yellow)"
+  energy-solar-color: "var(--fx-yellow)"
+  energy-battery-in-color: "var(--fx-blue)"
+  energy-battery-out-color: "#5ee39b"
+  energy-gas-color: "var(--fx-red)"
+  energy-water-color: "var(--fx-blue)"
+  graph-color-1: "#d5b465"
+  graph-color-2: "#5a69c4"
+  graph-color-3: "#e0361c"
+  graph-color-4: "#9f9fa9"
+  graph-color-5: "#fafafa"
+  rgb-primary-color: "213, 180, 101"
+  rgb-accent-color: "213, 180, 101"
+  rgb-primary-text-color: "250, 250, 250"
+  rgb-secondary-text-color: "159, 159, 169"
+  rgb-card-background-color: "24, 24, 27"
+
+  # Optional card-mod polish (inert if card-mod is not installed)
+  card-mod-card-yaml: |
+    .: |
+      ha-card {
+        border: 1px solid rgba(255, 255, 255, 0.14) !important;
+      }
+      .card-header {
+        font-family: var(--ha-font-family-heading) !important;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        font-weight: 600;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        margin-bottom: 8px;
+      }
+
+
+Evangelion Mono:
+  card-mod-theme: Evangelion Mono
+
+  # Upstream EVA-UI Mono tokens (.eu-shell[data-theme="mono"])
+  fx-ink: "#0a0a0a"
+  fx-card: "#171717"
+  fx-card-2: "#212121"
+  fx-white: "#ffffff"
+  fx-yellow: "#e9e9e9"
+  fx-grey: "#9c9c9c"
+  fx-frame: "#6a6a6a"
+  fx-line: "rgba(255, 255, 255, 0.1)"
+  fx-line-2: "rgba(255, 255, 255, 0.16)"
+
+  # Typography
+  primary-font-family: "'Barlow Condensed', 'Arial Narrow', -apple-system, BlinkMacSystemFont, sans-serif"
+  ha-font-family-body: "'Share Tech Mono', ui-monospace, 'SF Mono', Menlo, monospace"
+  ha-font-family-heading: "'Barlow Condensed', 'Arial Narrow', sans-serif"
+  ha-font-family-code: "'Share Tech Mono', ui-monospace, 'SF Mono', Menlo, monospace"
+  ha-font-family-longform: "'Newsreader', Georgia, serif"
+  ha-card-header-font-family: "var(--ha-font-family-heading)"
+  paper-font-common-base_-_font-family: "var(--ha-font-family-body)"
+  paper-font-common-code_-_font-family: "var(--ha-font-family-code)"
+  mdc-typography-font-family: "var(--ha-font-family-body)"
+
+  # Core colors
+  primary-color: "var(--fx-yellow)"
+  dark-primary-color: "#b4b4b4"
+  light-primary-color: "var(--fx-white)"
+  accent-color: "var(--fx-white)"
+  text-primary-color: "var(--fx-ink)"
+  primary-text-color: "var(--fx-white)"
+  secondary-text-color: "var(--fx-grey)"
+  disabled-text-color: "#5f5f5f"
+  disabled-color: "#333333"
+
+  # Backgrounds & surfaces
+  primary-background-color: "var(--fx-ink)"
+  secondary-background-color: "#0e0e0e"
+  card-background-color: "var(--fx-card)"
+  ha-card-background: "var(--fx-card)"
+  paper-card-background-color: "var(--fx-card)"
+  paper-dialog-background-color: "var(--fx-card)"
+  paper-listbox-background-color: "var(--fx-card-2)"
+  material-background-color: "var(--fx-ink)"
+  table-row-background-color: "var(--fx-card)"
+  table-row-alternative-background-color: "var(--fx-card-2)"
+  data-table-background-color: "var(--fx-card)"
+  more-info-header-background: "var(--fx-card-2)"
+  clear-background-color: "var(--fx-ink)"
+  divider-color: "var(--fx-line)"
+  outline-color: "var(--fx-line-2)"
+
+  # Sharp 0px control-room geometry
+  border-radius: "0px"
+  ha-card-border-radius: "0px"
+  ha-dialog-border-radius: "0px"
+  ha-card-border-color: "var(--fx-line-2)"
+  ha-card-border-width: "1px"
+  ha-card-border-style: "solid"
+  ha-card-box-shadow: "none"
+  ha-card-header-color: "var(--fx-white)"
+  ha-card-header-font-size: "18px"
+
+  # Header & sidebar
+  app-header-background-color: "var(--fx-ink)"
+  app-header-text-color: "var(--fx-white)"
+  app-header-selection-bar-color: "var(--fx-white)"
+  app-header-edit-background-color: "var(--fx-card-2)"
+  app-header-edit-text-color: "var(--fx-white)"
+  sidebar-background-color: "#0c0c0c"
+  sidebar-text-color: "var(--fx-white)"
+  sidebar-icon-color: "var(--fx-grey)"
+  sidebar-selected-text-color: "var(--fx-white)"
+  sidebar-selected-icon-color: "var(--fx-white)"
+  sidebar-selected-background-color: "rgba(255, 255, 255, 0.1)"
+
+  # Icons & states
+  state-icon-color: "var(--fx-grey)"
+  state-active-color: "var(--fx-white)"
+  state-inactive-color: "#5f5f5f"
+  state-icon-unavailable-color: "#444444"
+  state-on-color: "var(--fx-white)"
+  state-off-color: "#5f5f5f"
+  state-climate-heat-color: "var(--fx-white)"
+  state-climate-cool-color: "#b4b4b4"
+  state-climate-auto-color: "var(--fx-yellow)"
+  state-climate-idle-color: "#5f5f5f"
+
+  # Semantic / feedback colors (strict monochrome)
+  info-color: "#b4b4b4"
+  success-color: "#e9e9e9"
+  warning-color: "#ffffff"
+  error-color: "#ffffff"
+  label-badge-red: "#ffffff"
+  label-badge-yellow: "#e9e9e9"
+  label-badge-green: "#b4b4b4"
+  label-badge-blue: "#8a8a8a"
+  label-badge-grey: "#6a6a6a"
+  label-badge-background-color: "var(--fx-card-2)"
+  label-badge-text-color: "var(--fx-white)"
+
+  # Controls
+  switch-checked-button-color: "var(--fx-white)"
+  switch-checked-track-color: "rgba(255, 255, 255, 0.35)"
+  switch-unchecked-button-color: "#8a8a8a"
+  switch-unchecked-track-color: "rgba(255, 255, 255, 0.14)"
+  paper-slider-knob-color: "var(--fx-white)"
+  paper-slider-active-color: "var(--fx-white)"
+  paper-slider-pin-color: "var(--fx-white)"
+  paper-slider-container-color: "var(--fx-line-2)"
+  input-fill-color: "var(--fx-card-2)"
+  input-ink-color: "var(--fx-white)"
+  input-label-ink-color: "var(--fx-grey)"
+  input-idle-line-color: "var(--fx-line-2)"
+  input-hover-line-color: "var(--fx-white)"
+  input-outlined-idle-border-color: "var(--fx-line-2)"
+  input-outlined-hover-border-color: "var(--fx-white)"
+  mdc-theme-primary: "var(--fx-white)"
+  mdc-theme-surface: "var(--fx-card)"
+  mdc-theme-on-surface: "var(--fx-white)"
+  mdc-button-outline-color: "var(--fx-line-2)"
+
+  # Charts, energy & telemetry series
+  energy-grid-consumption-color: "#e9e9e9"
+  energy-grid-return-color: "#b4b4b4"
+  energy-solar-color: "#ffffff"
+  energy-battery-in-color: "#8a8a8a"
+  energy-battery-out-color: "#d4d4d4"
+  energy-gas-color: "#7a7a7a"
+  energy-water-color: "#9c9c9c"
+  graph-color-1: "#ffffff"
+  graph-color-2: "#b4b4b4"
+  graph-color-3: "#7a7a7a"
+  graph-color-4: "#e9e9e9"
+  graph-color-5: "#5f5f5f"
+  rgb-primary-color: "233, 233, 233"
+  rgb-accent-color: "255, 255, 255"
+  rgb-primary-text-color: "255, 255, 255"
+  rgb-secondary-text-color: "156, 156, 156"
+  rgb-card-background-color: "23, 23, 23"
+
+  # Optional card-mod polish (inert if card-mod is not installed)
+  card-mod-card-yaml: |
+    .: |
+      ha-card {
+        border: 1px solid rgba(255, 255, 255, 0.16) !important;
+      }
+      .card-header {
+        font-family: var(--ha-font-family-heading) !important;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-weight: 600;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        margin-bottom: 8px;
+      }
